@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-data-validator"
+version = "0.1.0"
+description = "Read-only, configuration-driven data quality checks for SQLite and CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+sqldv = "sqldv.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sqldv*"]
