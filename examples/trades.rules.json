@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "checks": [
+    {"name": "Trade IDs are present", "rule": "not_null", "table": "data", "column": "trade_id"},
+    {"name": "Trade IDs are unique", "rule": "unique", "table": "data", "column": "trade_id"},
+    {"name": "Asset types are present", "rule": "not_blank", "table": "data", "column": "asset_type"},
+    {"name": "Quantity is positive", "rule": "number_range", "table": "data", "column": "quantity", "min": 1},
+    {"name": "Currency is supported", "rule": "accepted_values", "table": "data", "column": "currency", "values": ["USD", "EUR", "GBP", "INR"]},
+    {"name": "Trade ID format", "rule": "regex", "table": "data", "column": "trade_id", "pattern": "T[0-9]{3}"},
+    {"name": "File is non-empty", "rule": "row_count", "table": "data", "min": 1}
+  ]
+}

@@ -1,0 +1,7 @@
+trade_id,asset_type,quantity,currency
+T001,Equity,120,USD
+T002,Bond,50,EUR
+T002,Equity,0,USD
+T004,ETF,25,GBP
+T005,Equity,12,XXX
+T006,,15,USD
